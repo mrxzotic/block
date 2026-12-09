@@ -1,0 +1,28 @@
+# Swift / Xcode / Build artifacts
+.build/
+.swiftpm/
+dist/
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
+DerivedData/
+
+# macOS & Editor noise
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Python / local runtime caches
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.log
+*.db
+*.db-wal
+*.db-shm
